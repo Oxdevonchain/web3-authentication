@@ -1,7 +1,6 @@
 import { Chains, createWeb3Auth } from '@kolirt/vue-web3-auth'
-import { createApp } from 'vue'
-
 import 'bootstrap/dist/css/bootstrap.min.css'
+import { createApp } from 'vue'
 
 import App from './App.vue'
 
